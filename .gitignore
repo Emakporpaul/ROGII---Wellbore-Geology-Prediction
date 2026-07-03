@@ -1,0 +1,36 @@
+# Virtual environment
+.venv/
+
+# Large data files — never commit these
+data/raw/
+data/processed/
+kaggle_features/
+kaggle_models/
+kaggle_upload/
+
+# Trained model binaries
+models/
+notebooks/models/
+
+# Submission files
+submission.csv
+outputs/submissions/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Check scripts
+check_features.py
